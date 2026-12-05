@@ -25,13 +25,13 @@ void setup() {
   pinMode(IN4, OUTPUT);
   pinMode(IRR, INPUT);
   pinMode(IRL, INPUT);
-
+  analogWrite(ENA, 10); 
+  analogWrite(ENB, 10);
 }
 
 void loop() {
-//sets the speed of the motor to the MAX
-  analogWrite(ENA, 10); //to be changed
-  analogWrite(ENB, 10);
+
+
 
 //gets both motors in the forward moving position
   digitalWrite(IN1, LOW);
@@ -47,17 +47,17 @@ void loop() {
   bool leftdec = (digitalRead(IRL) == LOW);
 // maybe to be changed
 
-if (rightdec && !leftdec) {analogWrite (ENA, 5);
-rightdec && !leftdec analogWrite (ENB, 20);
+if (rightdec && !leftdec) {
+analogWrite (ENA, 5);
+analogWrite (ENB, 20);
 }
-// tbc right turb
+// tbc right turn
 
-if (leftdec && !rightdec) {analogWrite (ENA, 5);
-(leftdec && !rightdec) analogWrite (ENB, 20);
+else if (leftdec && !rightdec) {
+analogWrite (ENA, 5);
+analogWrite (ENB, 20);
 }
-else if { analogWrite(ENA, 10);  analogWrite(ENB, 10);
+else if { 
+analogWrite(ENA, 10);  analogWrite(ENB, 10);
 }
-
-
-
 }
