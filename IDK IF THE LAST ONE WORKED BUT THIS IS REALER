@@ -47,11 +47,11 @@ void loop() {
   bool leftdec = (digitalRead(IRL) == LOW);
 // maybe to be changed
 
-if rightdec && !leftdec analogWrite (ENA, 5)
-if rightdec && !leftdec analogWrite (ENB, 20)
+if rightdec && !leftdec analogWrite (ENA, 5);
+if rightdec && !leftdec analogWrite (ENB, 20);
 // tbc right turb
-if leftdec && !rightdec analogWrite (ENA, 5)
-if leftdec && !rightdec analogWrite (ENB, 20)
+if leftdec && !rightdec analogWrite (ENA, 5);
+if leftdec && !rightdec analogWrite (ENB, 20);
 
 
 
