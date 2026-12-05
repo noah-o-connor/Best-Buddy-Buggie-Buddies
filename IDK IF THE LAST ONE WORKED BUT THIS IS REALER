@@ -55,8 +55,7 @@ rightdec && !leftdec analogWrite (ENB, 20);
 if (leftdec && !rightdec) {analogWrite (ENA, 5);
 (leftdec && !rightdec) analogWrite (ENB, 20);
 }
-else if { analogWrite(ENA, 10); //to be changed
-  analogWrite(ENB, 10);
+else if { analogWrite(ENA, 10);  analogWrite(ENB, 10);
 }
 
 
